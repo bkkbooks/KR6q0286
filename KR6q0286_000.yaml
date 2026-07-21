@@ -1,13 +1,10 @@
 canonical_identifier: bkk:krp/KR6q0286/x/v1/juan/0
 seq: 0
-front:
+body:
   text: 白雲禪録天下之顱圓而裾方者迹滿山谷求其所至之學或得於心或得於言得於心有失於言非所謂得心得於言有失於心非所謂得言是皆明於一偏而瞽於雙照若吾端師者以超卓異之資生於衡湘間能以不心而心何有而不可於心能以不言而言何有而不可於言用是而巾屨于州者有二曰江曰舒香火于寺者有六曰承天曰圓通曰法華曰龍門曰興化曰海會所居既廣所言亦富其門弟子處凝者編而為帙分上中下以豫知師之多求名其帙而又俾序其首余以師終海會海會之山曰白雲故總題曰白雲禪録若其得法之因語載帙中此不復道後之人由余文以推其心則知心者無閡於言索其言則知言者無閡於心然後所以信為吾端師也太原王孜序
   hash: sha256:2bdde4ed0724542af3ea8b417611576e7b67d69183430368a301280475b7512d
   markers:
   - {type: 序, offset: 0, content: No. 1352-A 白雲禪錄, id: KR6q0286_X_000-mulu-1, level: '1'}
-body:
-  text: ''
-  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
 metadata:
   title: 白雲守端禪師廣錄
   edition:
@@ -16,4 +13,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/X/X69/X69n1352.xml
     old_id: X69n1352
-hash: sha256:b967210f522447f7517f4549a21916aa88e555659de76c44eb6afa6a9637ca9c
+hash: sha256:8cd243b2cd37eeed2b5e329bf03e7fca7a366eb4347f100bdb486c55ae08b982

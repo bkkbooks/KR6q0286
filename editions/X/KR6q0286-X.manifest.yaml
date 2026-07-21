@@ -19,13 +19,13 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0286_000-X.yaml, hash: 'sha256:e98e54dfe7ef69204e2c7ae06bdc16f1ed6fbcca9edc433b563ba45d59cc6ed3'}
+  - {seq: 0, filename: KR6q0286_000-X.yaml, hash: 'sha256:537a5d784cf796d9ad16818b400934a171190c7bf2a79a04469fac81ef8cf02b'}
   - {seq: 1, filename: KR6q0286_001-X.yaml, hash: 'sha256:9a58f332016f5129903fad4a06fb6967cc5314d1cfe416ef6b53092a64d95da8'}
   - {seq: 2, filename: KR6q0286_002-X.yaml, hash: 'sha256:65f8dbc28140f8a4d4fe7579c7c10b4c96b06d4d0925c168396674fe06f519d8'}
   - {seq: 3, filename: KR6q0286_003-X.yaml, hash: 'sha256:fa4e92253287e5c454a6f2c95effbd389971395dea60fcf358f5bf879500a85e'}
   - {seq: 4, filename: KR6q0286_004-X.yaml, hash: 'sha256:fdf308ab0502c53c6992bc2e996ee6d11f00b807103a0402c60886769838ce6d'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0286_000-X.markers.yaml, hash: 'sha256:3f0e0a4a2ff8f8b6c87dfe90bf99d31bfb80a1215620884fe87453508cc0f175'}
+  - {seq: 0, role: markers, filename: assets/KR6q0286_000-X.markers.yaml, hash: 'sha256:3f1052250a3cf38b63c1310e012971c9483855f1f5305827e6c68f3d7715b852'}
   - {seq: 1, role: markers, filename: assets/KR6q0286_001-X.markers.yaml, hash: 'sha256:b29ed82b8d3434d5408e76fdf7cfaff85496b328c9e1d668db669a53507fd156'}
   - {seq: 2, role: markers, filename: assets/KR6q0286_002-X.markers.yaml, hash: 'sha256:dddf1502a07f630b78ca0af81df73459be45085d23d024c583ea694331dd38ba'}
   - {seq: 3, role: markers, filename: assets/KR6q0286_003-X.markers.yaml, hash: 'sha256:6b640fa5a2417a9b1c91b7fed6a68c8918b12ff6fed33807d9e704cdf5c2c8f9'}
@@ -35,7 +35,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0286_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1352-A 白雲禪錄
@@ -801,4 +801,4 @@ table_of_contents:
   label: 自題
   type: mulu
   level: 1
-hash: sha256:5217faa7f931f355d52017712d42294e2e6cdbdc2c87422742db8be41529d8e9
+hash: sha256:a75aabe8ed564480310847e63aba3e4115fbf6e87771fe945e7323a1bc4a6935

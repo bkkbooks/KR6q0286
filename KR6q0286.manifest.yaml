@@ -21,13 +21,13 @@ editions:
 - short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0286_000.yaml, hash: 'sha256:b967210f522447f7517f4549a21916aa88e555659de76c44eb6afa6a9637ca9c'}
+  - {seq: 0, filename: KR6q0286_000.yaml, hash: 'sha256:8cd243b2cd37eeed2b5e329bf03e7fca7a366eb4347f100bdb486c55ae08b982'}
   - {seq: 1, filename: KR6q0286_001.yaml, hash: 'sha256:ef3f827ca65174c8cdf9c8f86c297dce64996987a73dd0ccc4d839e556317a1d'}
   - {seq: 2, filename: KR6q0286_002.yaml, hash: 'sha256:08c1bf8b699ca5b6a54537af787b3e2959e6266cad763329e1c9d81a261b522d'}
   - {seq: 3, filename: KR6q0286_003.yaml, hash: 'sha256:0ba2ce04812a579204b94464d667aa4074d9ae5dc2a18d9c67ef6c999d58d3d8'}
   - {seq: 4, filename: KR6q0286_004.yaml, hash: 'sha256:9f6454acd6fe13ab3b0fe3f028701f01602294de02c277537ecf6701a600401f'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0286_000.markers.yaml, hash: 'sha256:580ede0eda77a4afbbad620b283398608c0032b9ae80c3697ee61bbad15751db'}
+  - {seq: 0, role: markers, filename: assets/KR6q0286_000.markers.yaml, hash: 'sha256:300ba4b64a40a10bdcab8c6adf99bea0de079d0884808f229b1a8de96cea62de'}
   - {seq: 1, role: markers, filename: assets/KR6q0286_001.markers.yaml, hash: 'sha256:6e492c90c0b5f59b8f130c2aab83f452677cb366ae2b5af18a7c98b1b42a325c'}
   - {seq: 2, role: markers, filename: assets/KR6q0286_002.markers.yaml, hash: 'sha256:6639f42c31fb9d9bea52dc577eb351cc6611b58bcaa967b8455fba3512e8f454'}
   - {seq: 3, role: markers, filename: assets/KR6q0286_003.markers.yaml, hash: 'sha256:fa990a77a0327158906dee244b522e2136ee8b33bfca45dc3e2cd14d8c5f447a'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0286_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1352-A 白雲禪錄
@@ -803,7 +803,7 @@ table_of_contents:
   label: 自題
   type: mulu
   level: 1
-hash: sha256:b885f959fb23114d76e5717f409bfa90d10b5da1a59f62ccfb1aa0363403d9c8
+hash: sha256:0d08add6b34aad2ab718c8b55764180145ae1bd3244fbd91c77d8e3cd1a32f33
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
